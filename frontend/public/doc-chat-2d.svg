@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-label="Flat illustration of documents and a question bubble">
+  <g opacity="0.28">
+    <!-- back sheet -->
+    <path d="M470 78h196l40 40v244a12 12 0 0 1-12 12H470a12 12 0 0 1-12-12V90a12 12 0 0 1 12-12Z" fill="#dceae5"/>
+    <path d="M666 78v40h40" stroke="#678482" stroke-width="3" fill="none"/>
+    <!-- middle sheet -->
+    <path d="M430 116h190l38 38v224a12 12 0 0 1-12 12H430a12 12 0 0 1-12-12V128a12 12 0 0 1 12-12Z" fill="#c2d8d2"/>
+    <path d="M620 116v38h38" stroke="#678482" stroke-width="3" fill="none"/>
+    <!-- front sheet -->
+    <path d="M392 158h186l36 36v208a12 12 0 0 1-12 12H392a12 12 0 0 1-12-12V170a12 12 0 0 1 12-12Z" fill="#a8c5bd"/>
+    <path d="M578 158v36h36" stroke="#1b3b36" stroke-width="3" fill="none"/>
+    <g fill="#1b3b36" opacity="0.55">
+      <rect x="410" y="222" width="132" height="7" rx="3.5"/>
+      <rect x="410" y="246" width="108" height="7" rx="3.5"/>
+      <rect x="410" y="270" width="124" height="7" rx="3.5"/>
+      <rect x="410" y="294" width="86" height="7" rx="3.5"/>
+    </g>
+    <!-- dotted path -->
+    <path d="M392 300c-40 0-58 16-82 42" stroke="#678482" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/>
+    <!-- question bubble -->
+    <path d="M196 264h122a18 18 0 0 1 18 18v58a18 18 0 0 1-18 18h-58l-30 26v-26h-34a18 18 0 0 1-18-18v-58a18 18 0 0 1 18-18Z" fill="#1b3b36"/>
+    <path d="M247 293a13 13 0 1 1 17 12v9" stroke="#f7faf8" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="264" cy="326" r="3.5" fill="#f7faf8"/>
+    <!-- small accent bubble -->
+    <circle cx="690" cy="128" r="18" fill="#678482"/>
+    <rect x="682" y="120" width="16" height="4" rx="2" fill="#f7faf8"/>
+    <rect x="682" y="130" width="10" height="4" rx="2" fill="#f7faf8"/>
+  </g>
+</svg>
